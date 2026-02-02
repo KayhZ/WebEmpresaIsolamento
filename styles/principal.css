@@ -1,0 +1,16 @@
+:root {
+    --cor-fundo: black;
+    --cor-letra: white;
+    --cor-destaque: #52AB52;
+    --cor-titulo: #37eb37cc;
+    --fonte-size: 16px; 
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: var(--cor-fundo);
+}
